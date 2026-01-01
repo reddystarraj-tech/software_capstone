@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard | EcoTrade</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2>Welcome <span id="userName"></span></h2>
+
+<div class="card">
+  <h3>Upload Waste</h3>
+  <input type="file" id="image">
+  <input id="type" placeholder="Plastic / Metal / Organic">
+  <select id="mode">
+    <option value="sell">Sell</option>
+    <option value="buy">Buy</option>
+  </select>
+  <button onclick="submitWaste()">Submit</button>
+</div>
+
+<h3>Marketplace</h3>
+<div id="market"></div>
+
+<script src="js/dashboard.js"></script>
+<script src="js/market.js"></script>
+</body>
+</html>
